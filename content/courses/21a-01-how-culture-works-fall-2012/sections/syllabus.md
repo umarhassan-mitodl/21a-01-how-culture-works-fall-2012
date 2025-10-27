@@ -1,8 +1,6 @@
 ---
 content_type: page
 course_id: 21a-01-how-culture-works-fall-2012
-hide_download: true
-hide_download_original: null
 layout: course_section
 menu:
   21a-01-how-culture-works-fall-2012:
@@ -30,7 +28,7 @@ Requirements
 
 ### Class Attendance / Participation
 
-I take attendance and participation very seriously, as this is a [CI-H](http://web.mit.edu/commreq/cih.html) course. By all means try not to miss a class even if you are underprepared. If you must be absent, alert the instructors prior to your absence. More than one _unexcused_ absence will affect your final grade. _Participating_ means that you complete assigned readings prior to each class, take notes in the class, and participate in discussions and ask questions for clarification as you need.
+I take attendance and participation very seriously, as this is a {{% resource_link "d6a96fd7-ff07-4c0b-8ee6-a3e6e688b81c" "CI-H" %}} course. By all means try not to miss a class even if you are underprepared. If you must be absent, alert the instructors prior to your absence. More than one _unexcused_ absence will affect your final grade. _Participating_ means that you complete assigned readings prior to each class, take notes in the class, and participate in discussions and ask questions for clarification as you need.
 
 Recitations are your chance to exchange ideas, ask questions, demonstrate your knowledge and your opinion, and learn from each other. During recitation students will be asked to lead the discussion for a part of the hour. You can use the questions that are provided for the readings or you can come up with your own. You can volunteer to lead a discussion if you choose the topic and date ahead of time and inform the instructor. When no volunteers are present, the recitation leader will nominate a leader during the class.
 
@@ -52,7 +50,7 @@ You will use methodologies that are covered in lectures, readings, and discussio
 
 Please submit only hard copies of the final drafts of your written work! Following your third fieldwork project on Halloween, each student will make a conference-style presentation in class.
 
-The requirements for this subject conform to the requirements for all [HASS-Ds](http://shass.mit.edu/undergraduate/hass).
+The requirements for this subject conform to the requirements for all {{% resource_link "1e52f287-453c-4c65-a826-5bb1d91f3d9e" "HASS-Ds" %}}.
 
 Grading
 -------
@@ -74,7 +72,7 @@ This class has a "no electronics" policy (no laptops, cell phones, iPods, iPads 
 Required Text
 -------------
 
-[![Buy at Amazon](/images/a_logo_17.gif)](http://www.amazon.com/exec/obidos/ASIN/0415039495/ref=nosim/mitopencourse-20) Hebdige, Dick. _Subculture: The Meaning of Style_. Routledge, 1979. ISBN: 9780415039499.
+{{% resource_link "5aa49631-3a66-4d79-9b2e-10c2c57ba9ab" "![Buy at Amazon](/images/a_logo_17.gif)" %}} Hebdige, Dick. _Subculture: The Meaning of Style_. Routledge, 1979. ISBN: 9780415039499.
 
 Writing
 -------

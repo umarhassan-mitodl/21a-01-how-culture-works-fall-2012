@@ -1,8 +1,6 @@
 ---
 content_type: page
 course_id: 21a-01-how-culture-works-fall-2012
-hide_download: true
-hide_download_original: null
 layout: course_home
 menu:
   21a-01-how-culture-works-fall-2012:
